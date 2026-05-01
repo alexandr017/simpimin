@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simpimin - Edit Post</title>
+    <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/vendor/fontawesome/css/fontawesome-all.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="layout">
+    <aside class="sidebar">
+        <div class="brand">simpimin</div>
+        <ul class="menu">
+            <li><a href="index.html"><i class="fas fa-home"></i>Dashboard</a></li>
+            <li class="menu-title">Content</li>
+            <li><a href="posts.html"><i class="fas fa-newspaper"></i>Posts</a></li>
+            <li><a href="users.html"><i class="fas fa-users"></i>Users</a></li>
+            <li><a href="#"><i class="fas fa-folder-open"></i>Categories</a></li>
+            <li class="menu-title">System</li>
+            <li><a href="#"><i class="fas fa-cog"></i>Settings</a></li>
+            <li><a href="activity-log.html"><i class="fas fa-history"></i>Activity Log</a></li>
+        </ul>
+    </aside>
+
+    <main class="main">
+        <header class="topbar">
+            <div class="topbar-left">
+                <button class="sidebar-toggle js-sidebar-toggle" type="button" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <h1>Edit Post</h1>
+            </div>
+            <div class="topbar-right">
+                <div class="topbar-user">
+                    <strong>Demo Admin</strong>
+                    <span class="muted">demo-admin</span>
+                </div>
+                <a class="btn-logout" href="#" onclick="return false;">Sign out</a>
+            </div>
+        </header>
+
+        <div class="container">
+            <section class="panel">
+                <div class="breadcrumbs"><a href="index.html">Home</a> &rarr; <a href="posts.html">Posts</a> &rarr; Edit</div>
+                <h1 class="page-title">Edit Post</h1>
+                <form class="form-grid" action="#" method="post" onsubmit="return false;">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="lang">Language</label>
+                            <select id="lang" required>
+                                <option value="en" selected>English</option>
+                                <option value="de">German</option>
+                                <option value="fr">French</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="status">Status</label>
+                            <select id="status" required>
+                                <option value="enabled" selected>Enabled</option>
+                                <option value="disabled">Disabled</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="title">Title</label>
+                        <input id="title" type="text" value="How to structure content sections" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="slug">Slug</label>
+                        <input id="slug" type="text" value="how-to-structure-content-sections" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="content">Content</label>
+                        <textarea id="content" required>This is a sample editable text for the post body. Replace it with your own content.</textarea>
+                    </div>
+                    <div class="form-actions">
+                        <a class="btn" href="posts.html">Cancel</a>
+                        <button class="btn btn-create" type="submit"><i class="fas fa-save"></i>Update</button>
+                    </div>
+                </form>
+            </section>
+        </div>
+    </main>
+</div>
+<div class="sidebar-overlay js-sidebar-overlay"></div>
+<script src="assets/js/layout.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simpimin - Users</title>
+    <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/vendor/fontawesome/css/fontawesome-all.css">
+    <link rel="stylesheet" href="assets/vendor/datatables/css/dataTables.bootstrap4.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="layout">
+    <aside class="sidebar">
+        <div class="brand">simpimin</div>
+        <ul class="menu">
+            <li><a href="index.html"><i class="fas fa-home"></i>Dashboard</a></li>
+            <li class="menu-title">Content</li>
+            <li><a href="posts.html"><i class="fas fa-newspaper"></i>Posts</a></li>
+            <li><a class="active" href="users.html"><i class="fas fa-users"></i>Users</a></li>
+            <li><a href="#"><i class="fas fa-folder-open"></i>Categories</a></li>
+            <li class="menu-title">System</li>
+            <li><a href="#"><i class="fas fa-cog"></i>Settings</a></li>
+            <li><a href="activity-log.html"><i class="fas fa-history"></i>Activity Log</a></li>
+        </ul>
+    </aside>
+
+    <main class="main">
+        <header class="topbar">
+            <div class="topbar-left">
+                <button class="sidebar-toggle js-sidebar-toggle" type="button" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <h1>Users</h1>
+            </div>
+            <div class="topbar-right">
+                <div class="topbar-user">
+                    <strong>Demo Admin</strong>
+                    <span class="muted">demo-admin</span>
+                </div>
+                <a class="btn-logout" href="#" onclick="return false;">Sign out</a>
+            </div>
+        </header>
+
+        <div class="container">
+            <section class="panel">
+                <div class="breadcrumbs"><a href="index.html">Home</a> &rarr; Users</div>
+                <h1 class="page-title">Users</h1>
+                <p class="lead">Fully anonymized demo user records.</p>
+                <button class="btn btn-create mb-3"><i class="fas fa-plus"></i>Invite</button>
+                <div class="table-wrap">
+                    <table class="js-demo-table table table-hover">
+                        <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Role</th>
+                            <th>Email</th>
+                            <th>Status</th>
+                            <th class="action-col">Actions</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr><td>1</td><td>User Alpha</td><td>Administrator</td><td>alpha@example.test</td><td><span class="status ok">active</span></td><td class="action-col"><div class="table-actions"><a href="#" class="action-btn action-view" title="View"><i class="fas fa-eye"></i></a><a href="#" class="action-btn action-edit" title="Edit"><i class="fas fa-edit"></i></a><a href="#" class="action-btn action-delete js-delete" title="Delete"><i class="fas fa-trash"></i></a></div></td></tr>
+                        <tr><td>2</td><td>User Beta</td><td>Editor</td><td>beta@example.test</td><td><span class="status ok">active</span></td><td class="action-col"><div class="table-actions"><a href="#" class="action-btn action-view" title="View"><i class="fas fa-eye"></i></a><a href="#" class="action-btn action-edit" title="Edit"><i class="fas fa-edit"></i></a><a href="#" class="action-btn action-delete js-delete" title="Delete"><i class="fas fa-trash"></i></a></div></td></tr>
+                        <tr><td>3</td><td>User Gamma</td><td>Moderator</td><td>gamma@example.test</td><td><span class="status off">blocked</span></td><td class="action-col"><div class="table-actions"><a href="#" class="action-btn action-view" title="View"><i class="fas fa-eye"></i></a><a href="#" class="action-btn action-edit" title="Edit"><i class="fas fa-edit"></i></a><a href="#" class="action-btn action-delete js-delete" title="Delete"><i class="fas fa-trash"></i></a></div></td></tr>
+                        <tr><td>4</td><td>User Delta</td><td>Author</td><td>delta@example.test</td><td><span class="status ok">active</span></td><td class="action-col"><div class="table-actions"><a href="#" class="action-btn action-view" title="View"><i class="fas fa-eye"></i></a><a href="#" class="action-btn action-edit" title="Edit"><i class="fas fa-edit"></i></a><a href="#" class="action-btn action-delete js-delete" title="Delete"><i class="fas fa-trash"></i></a></div></td></tr>
+                        <tr><td>5</td><td>User Sigma</td><td>Viewer</td><td>sigma@example.test</td><td><span class="status off">inactive</span></td><td class="action-col"><div class="table-actions"><a href="#" class="action-btn action-view" title="View"><i class="fas fa-eye"></i></a><a href="#" class="action-btn action-edit" title="Edit"><i class="fas fa-edit"></i></a><a href="#" class="action-btn action-delete js-delete" title="Delete"><i class="fas fa-trash"></i></a></div></td></tr>
+                        <tr><td>6</td><td>User Kappa</td><td>Administrator</td><td>kappa@example.test</td><td><span class="status ok">active</span></td><td class="action-col"><div class="table-actions"><a href="#" class="action-btn action-view" title="View"><i class="fas fa-eye"></i></a><a href="#" class="action-btn action-edit" title="Edit"><i class="fas fa-edit"></i></a><a href="#" class="action-btn action-delete js-delete" title="Delete"><i class="fas fa-trash"></i></a></div></td></tr>
+                        <tr><td>7</td><td>User Omicron</td><td>Editor</td><td>omicron@example.test</td><td><span class="status off">blocked</span></td><td class="action-col"><div class="table-actions"><a href="#" class="action-btn action-view" title="View"><i class="fas fa-eye"></i></a><a href="#" class="action-btn action-edit" title="Edit"><i class="fas fa-edit"></i></a><a href="#" class="action-btn action-delete js-delete" title="Delete"><i class="fas fa-trash"></i></a></div></td></tr>
+                        <tr><td>8</td><td>User Lambda</td><td>Viewer</td><td>lambda@example.test</td><td><span class="status ok">active</span></td><td class="action-col"><div class="table-actions"><a href="#" class="action-btn action-view" title="View"><i class="fas fa-eye"></i></a><a href="#" class="action-btn action-edit" title="Edit"><i class="fas fa-edit"></i></a><a href="#" class="action-btn action-delete js-delete" title="Delete"><i class="fas fa-trash"></i></a></div></td></tr>
+                        <tr><td>9</td><td>User Theta</td><td>Moderator</td><td>theta@example.test</td><td><span class="status ok">active</span></td><td class="action-col"><div class="table-actions"><a href="#" class="action-btn action-view" title="View"><i class="fas fa-eye"></i></a><a href="#" class="action-btn action-edit" title="Edit"><i class="fas fa-edit"></i></a><a href="#" class="action-btn action-delete js-delete" title="Delete"><i class="fas fa-trash"></i></a></div></td></tr>
+                        <tr><td>10</td><td>User Zeta</td><td>Author</td><td>zeta@example.test</td><td><span class="status off">inactive</span></td><td class="action-col"><div class="table-actions"><a href="#" class="action-btn action-view" title="View"><i class="fas fa-eye"></i></a><a href="#" class="action-btn action-edit" title="Edit"><i class="fas fa-edit"></i></a><a href="#" class="action-btn action-delete js-delete" title="Delete"><i class="fas fa-trash"></i></a></div></td></tr>
+                        <tr><td>11</td><td>User Rho</td><td>Editor</td><td>rho@example.test</td><td><span class="status ok">active</span></td><td class="action-col"><div class="table-actions"><a href="#" class="action-btn action-view" title="View"><i class="fas fa-eye"></i></a><a href="#" class="action-btn action-edit" title="Edit"><i class="fas fa-edit"></i></a><a href="#" class="action-btn action-delete js-delete" title="Delete"><i class="fas fa-trash"></i></a></div></td></tr>
+                        <tr><td>12</td><td>User Pi</td><td>Viewer</td><td>pi@example.test</td><td><span class="status ok">active</span></td><td class="action-col"><div class="table-actions"><a href="#" class="action-btn action-view" title="View"><i class="fas fa-eye"></i></a><a href="#" class="action-btn action-edit" title="Edit"><i class="fas fa-edit"></i></a><a href="#" class="action-btn action-delete js-delete" title="Delete"><i class="fas fa-trash"></i></a></div></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </main>
+</div>
+<div class="sidebar-overlay js-sidebar-overlay"></div>
+
+<script src="assets/vendor/jquery/jquery-3.3.1.min.js"></script>
+<script src="assets/vendor/datatables/js/jquery.dataTables.min.js"></script>
+<script src="assets/vendor/datatables/js/dataTables.bootstrap4.min.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/layout.js"></script>
+</body>
+</html>

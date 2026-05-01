@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simpimin - Dashboard</title>
+    <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/vendor/fontawesome/css/fontawesome-all.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="layout">
+    <aside class="sidebar">
+        <div class="brand">simpimin</div>
+        <ul class="menu">
+            <li><a class="active" href="index.html"><i class="fas fa-home"></i>Dashboard</a></li>
+            <li class="menu-title">Content</li>
+            <li><a href="posts.html"><i class="fas fa-newspaper"></i>Posts</a></li>
+            <li><a href="users.html"><i class="fas fa-users"></i>Users</a></li>
+            <li><a href="#"><i class="fas fa-folder-open"></i>Categories</a></li>
+            <li class="menu-title">System</li>
+            <li><a href="#"><i class="fas fa-cog"></i>Settings</a></li>
+            <li><a href="activity-log.html"><i class="fas fa-history"></i>Activity Log</a></li>
+        </ul>
+    </aside>
+
+    <main class="main">
+        <header class="topbar">
+            <div class="topbar-left">
+                <button class="sidebar-toggle js-sidebar-toggle" type="button" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <h1>Dashboard</h1>
+            </div>
+            <div class="topbar-right">
+                <div class="topbar-user">
+                    <strong>Demo Admin</strong>
+                    <span class="muted">demo-admin</span>
+                </div>
+                <a class="btn-logout" href="#" onclick="return false;">Sign out</a>
+            </div>
+        </header>
+
+        <div class="container">
+            <section class="panel">
+                <div class="breadcrumbs"><a href="index.html">Home</a></div>
+                <h1 class="page-title">Dashboard</h1>
+                <p class="lead">A reusable Simpimin admin panel demo for any project.</p>
+                <div class="dashboard-grid">
+                    <a class="dash-card dash-card--sky" href="posts.html">
+                        <span class="dash-card-bg-icon"><i class="fas fa-newspaper"></i></span>
+                        <span class="dash-card-body">
+                            <span class="dash-card-value">128</span>
+                            <span class="dash-card-label">Posts</span>
+                            <span class="dash-card-hint">Demo content items</span>
+                        </span>
+                        <span class="dash-card-cta">Open <i class="fas fa-arrow-right"></i></span>
+                    </a>
+                    <a class="dash-card dash-card--emerald" href="users.html">
+                        <span class="dash-card-bg-icon"><i class="fas fa-users"></i></span>
+                        <span class="dash-card-body">
+                            <span class="dash-card-value">42</span>
+                            <span class="dash-card-label">Users</span>
+                            <span class="dash-card-hint">Test accounts</span>
+                        </span>
+                        <span class="dash-card-cta">Open <i class="fas fa-arrow-right"></i></span>
+                    </a>
+                    <a class="dash-card dash-card--violet" href="#">
+                        <span class="dash-card-bg-icon"><i class="fas fa-film"></i></span>
+                        <span class="dash-card-body">
+                            <span class="dash-card-value">16</span>
+                            <span class="dash-card-label">Media Reviews</span>
+                            <span class="dash-card-hint">Catalog entries</span>
+                        </span>
+                        <span class="dash-card-cta">Open <i class="fas fa-arrow-right"></i></span>
+                    </a>
+                    <a class="dash-card dash-card--amber" href="#">
+                        <span class="dash-card-bg-icon"><i class="fas fa-list-ol"></i></span>
+                        <span class="dash-card-body">
+                            <span class="dash-card-value">712</span>
+                            <span class="dash-card-label">Knowledge Blocks</span>
+                            <span class="dash-card-hint">Structured records</span>
+                        </span>
+                        <span class="dash-card-cta">Open <i class="fas fa-arrow-right"></i></span>
+                    </a>
+                    <a class="dash-card dash-card--slate" href="#">
+                        <span class="dash-card-bg-icon"><i class="fas fa-file-alt"></i></span>
+                        <span class="dash-card-body">
+                            <span class="dash-card-value">81</span>
+                            <span class="dash-card-label">Static Pages</span>
+                            <span class="dash-card-hint">Templates and text pages</span>
+                        </span>
+                        <span class="dash-card-cta">Open <i class="fas fa-arrow-right"></i></span>
+                    </a>
+                    <a class="dash-card dash-card--rose" href="#">
+                        <span class="dash-card-bg-icon"><i class="fas fa-comments"></i></span>
+                        <span class="dash-card-body">
+                            <span class="dash-card-value">0</span>
+                            <span class="dash-card-label">Comments</span>
+                            <span class="dash-card-hint">Moderation queue</span>
+                        </span>
+                        <span class="dash-card-cta">Open <i class="fas fa-arrow-right"></i></span>
+                    </a>
+                </div>
+                <div class="journal-note">
+                    Last 24h in <strong>activity log</strong> - 0 entries
+                </div>
+            </section>
+        </div>
+    </main>
+</div>
+<div class="sidebar-overlay js-sidebar-overlay"></div>
+<script src="assets/js/layout.js"></script>
+</body>
+</html>

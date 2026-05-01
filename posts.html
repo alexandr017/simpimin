@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simpimin - Posts</title>
+    <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/vendor/fontawesome/css/fontawesome-all.css">
+    <link rel="stylesheet" href="assets/vendor/datatables/css/dataTables.bootstrap4.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="layout">
+    <aside class="sidebar">
+        <div class="brand">simpimin</div>
+        <ul class="menu">
+            <li><a href="index.html"><i class="fas fa-home"></i>Dashboard</a></li>
+            <li class="menu-title">Content</li>
+            <li><a class="active" href="posts.html"><i class="fas fa-newspaper"></i>Posts</a></li>
+            <li><a href="users.html"><i class="fas fa-users"></i>Users</a></li>
+            <li><a href="#"><i class="fas fa-folder-open"></i>Categories</a></li>
+            <li class="menu-title">System</li>
+            <li><a href="#"><i class="fas fa-cog"></i>Settings</a></li>
+            <li><a href="activity-log.html"><i class="fas fa-history"></i>Activity Log</a></li>
+        </ul>
+    </aside>
+
+    <main class="main">
+        <header class="topbar">
+            <div class="topbar-left">
+                <button class="sidebar-toggle js-sidebar-toggle" type="button" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <h1>Posts</h1>
+            </div>
+            <div class="topbar-right">
+                <div class="topbar-user">
+                    <strong>Demo Admin</strong>
+                    <span class="muted">demo-admin</span>
+                </div>
+                <a class="btn-logout" href="#" onclick="return false;">Sign out</a>
+            </div>
+        </header>
+
+        <div class="container">
+            <section class="panel">
+                <div class="breadcrumbs"><a href="index.html">Home</a> &rarr; Posts</div>
+                <h1 class="page-title">Posts</h1>
+                <p class="lead">Abstract post records for table showcase.</p>
+                <a class="btn btn-create mb-3" href="post-create.html"><i class="fas fa-plus"></i>Create</a>
+                <div class="table-wrap">
+                    <table class="js-demo-table table table-hover">
+                        <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Lang</th>
+                            <th>Title</th>
+                            <th>Status</th>
+                            <th class="action-col">Actions</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr><td>101</td><td>en</td><td>How to structure content sections</td><td><span class="status ok">enabled</span></td><td class="action-col"><div class="table-actions"><a href="#" class="action-btn action-view" title="View"><i class="fas fa-eye"></i></a><a href="post-edit.html" class="action-btn action-edit" title="Edit"><i class="fas fa-edit"></i></a><a href="#" class="action-btn action-delete js-delete" title="Delete"><i class="fas fa-trash"></i></a></div></td></tr>
+                        <tr><td>102</td><td>de</td><td>Landing page copy starter</td><td><span class="status off">disabled</span></td><td class="action-col"><div class="table-actions"><a href="#" class="action-btn action-view" title="View"><i class="fas fa-eye"></i></a><a href="post-edit.html" class="action-btn action-edit" title="Edit"><i class="fas fa-edit"></i></a><a href="#" class="action-btn action-delete js-delete" title="Delete"><i class="fas fa-trash"></i></a></div></td></tr>
+                        <tr><td>103</td><td>fr</td><td>Publishing workflow sample</td><td><span class="status off">disabled</span></td><td class="action-col"><div class="table-actions"><a href="#" class="action-btn action-view" title="View"><i class="fas fa-eye"></i></a><a href="post-edit.html" class="action-btn action-edit" title="Edit"><i class="fas fa-edit"></i></a><a href="#" class="action-btn action-delete js-delete" title="Delete"><i class="fas fa-trash"></i></a></div></td></tr>
+                        <tr><td>104</td><td>es</td><td>Weekly update template</td><td><span class="status ok">enabled</span></td><td class="action-col"><div class="table-actions"><a href="#" class="action-btn action-view" title="View"><i class="fas fa-eye"></i></a><a href="post-edit.html" class="action-btn action-edit" title="Edit"><i class="fas fa-edit"></i></a><a href="#" class="action-btn action-delete js-delete" title="Delete"><i class="fas fa-trash"></i></a></div></td></tr>
+                        <tr><td>105</td><td>it</td><td>Editorial style reference</td><td><span class="status ok">enabled</span></td><td class="action-col"><div class="table-actions"><a href="#" class="action-btn action-view" title="View"><i class="fas fa-eye"></i></a><a href="post-edit.html" class="action-btn action-edit" title="Edit"><i class="fas fa-edit"></i></a><a href="#" class="action-btn action-delete js-delete" title="Delete"><i class="fas fa-trash"></i></a></div></td></tr>
+                        <tr><td>106</td><td>pt</td><td>Internal memo article sample</td><td><span class="status off">disabled</span></td><td class="action-col"><div class="table-actions"><a href="#" class="action-btn action-view" title="View"><i class="fas fa-eye"></i></a><a href="post-edit.html" class="action-btn action-edit" title="Edit"><i class="fas fa-edit"></i></a><a href="#" class="action-btn action-delete js-delete" title="Delete"><i class="fas fa-trash"></i></a></div></td></tr>
+                        <tr><td>107</td><td>nl</td><td>Catalog update short format</td><td><span class="status ok">enabled</span></td><td class="action-col"><div class="table-actions"><a href="#" class="action-btn action-view" title="View"><i class="fas fa-eye"></i></a><a href="post-edit.html" class="action-btn action-edit" title="Edit"><i class="fas fa-edit"></i></a><a href="#" class="action-btn action-delete js-delete" title="Delete"><i class="fas fa-trash"></i></a></div></td></tr>
+                        <tr><td>108</td><td>pl</td><td>Release note body template</td><td><span class="status off">disabled</span></td><td class="action-col"><div class="table-actions"><a href="#" class="action-btn action-view" title="View"><i class="fas fa-eye"></i></a><a href="post-edit.html" class="action-btn action-edit" title="Edit"><i class="fas fa-edit"></i></a><a href="#" class="action-btn action-delete js-delete" title="Delete"><i class="fas fa-trash"></i></a></div></td></tr>
+                        <tr><td>109</td><td>en</td><td>New release changelog draft</td><td><span class="status ok">enabled</span></td><td class="action-col"><div class="table-actions"><a href="#" class="action-btn action-view" title="View"><i class="fas fa-eye"></i></a><a href="post-edit.html" class="action-btn action-edit" title="Edit"><i class="fas fa-edit"></i></a><a href="#" class="action-btn action-delete js-delete" title="Delete"><i class="fas fa-trash"></i></a></div></td></tr>
+                        <tr><td>110</td><td>de</td><td>Design update announcement</td><td><span class="status ok">enabled</span></td><td class="action-col"><div class="table-actions"><a href="#" class="action-btn action-view" title="View"><i class="fas fa-eye"></i></a><a href="post-edit.html" class="action-btn action-edit" title="Edit"><i class="fas fa-edit"></i></a><a href="#" class="action-btn action-delete js-delete" title="Delete"><i class="fas fa-trash"></i></a></div></td></tr>
+                        <tr><td>111</td><td>fr</td><td>Monthly digest intro post</td><td><span class="status off">disabled</span></td><td class="action-col"><div class="table-actions"><a href="#" class="action-btn action-view" title="View"><i class="fas fa-eye"></i></a><a href="post-edit.html" class="action-btn action-edit" title="Edit"><i class="fas fa-edit"></i></a><a href="#" class="action-btn action-delete js-delete" title="Delete"><i class="fas fa-trash"></i></a></div></td></tr>
+                        <tr><td>112</td><td>es</td><td>Help center update guide</td><td><span class="status ok">enabled</span></td><td class="action-col"><div class="table-actions"><a href="#" class="action-btn action-view" title="View"><i class="fas fa-eye"></i></a><a href="post-edit.html" class="action-btn action-edit" title="Edit"><i class="fas fa-edit"></i></a><a href="#" class="action-btn action-delete js-delete" title="Delete"><i class="fas fa-trash"></i></a></div></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </main>
+</div>
+<div class="sidebar-overlay js-sidebar-overlay"></div>
+
+<script src="assets/vendor/jquery/jquery-3.3.1.min.js"></script>
+<script src="assets/vendor/datatables/js/jquery.dataTables.min.js"></script>
+<script src="assets/vendor/datatables/js/dataTables.bootstrap4.min.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/layout.js"></script>
+</body>
+</html>
